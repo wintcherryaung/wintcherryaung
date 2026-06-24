@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <p> Panel-<span>X</span></p>
+            </div>
+
+            <ul class="navbar">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="banner">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="image/slider1.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/slider2.jpg" alt=""></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="about_us">
+            <div class="about_container">
+
+                <div class="left" data-aos="fade-right" data-aos-duration=4000><img src="image/about_us.jpg" alt="">
+                </div>
+
+                <div class="right">
+                    <small>About Us</small>
+                    <h1>Lorem Ipsum</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus dolore qui itaque minima sequi
+                        sapiente? Assumenda sequi modi quas, repellat, magnam ducimus voluptates eos harum itaque
+                        tenetur consectetur, debitis ipsam.
+
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="service">
+
+
+            <div class="service_container">
+                <h1>Why shop with us</h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ullam rem nobis sit voluptates voluptatibus
+                    laudantium reiciendis! Fugit dolores recusandae alias, possimus similique minus eligendi quod
+                    aperiam molestias modi odio fugiat!
+
+                </p>
+                <div class="service_cards">
+                    <div class="card" data-aos="fade-up" data-aos-delay="1000"><i class="fa-solid fa-truck"></i>
+                        <h2>Fast Delivery</h2>
+                        <p>Free shipping to all townships</p>
+                    </div>
+
+                    <div class="card" data-aos="fade-right" data-aos-delay="3000">
+                        <i class="fa-solid fa-shield"></i>
+                        <h2>Secure Payment</h2>
+                        <p>Your payment is safe with our enctyped systems</p>
+                    </div>
+
+                    <div class="card" data-aos="fade-right" data-aos-delay="4000">
+                        <i class="fa-solid fa-headphones"></i>
+                        <h2>24/7 support</h2>
+                        <p>Our dedicated team is here to help you anytime</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;My website. All right reserve.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            effect: "fade",
+            autoplay: {
+                delay: 3000,
+            },
+            speed: 5000,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    </script>
+
+
+
+
+</body>
+<script>
+    AOS.init({
+        delay: 0, // values from 0 to 3000, with step 50ms
+        duration: 1000,
+    });
+</script>
+
+</html>
